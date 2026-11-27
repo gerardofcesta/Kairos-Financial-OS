@@ -1,8 +1,8 @@
 # KAIROS (v1 Alpha Archive) — Evolution to Kairos Financial HS
 
 [![Status](https://img.shields.io/badge/Status-Historical%20Alpha%20Archive-64748b)](#architectural-evolution-v1-alpha--v9-production)
-[![Successor](https://img.shields.io/badge/New%20GitHub%20Architecture-Kairos--HS-10b981)](https://github.com/gerardofrancescocesta-bot/Kairos-HS)
-[![Ecosystem](https://img.shields.io/badge/Ecosystem-K--HS%20%2F%2F%20Human%20System-0ea5e9)](https://github.com/gerardofrancescocesta-bot/K-Human-System)
+[![Successor](https://img.shields.io/badge/New%20GitHub%20Architecture-Kairos--HS-10b981)](https://github.com/gerardofcesta/Kairos-HS)
+[![Ecosystem](https://img.shields.io/badge/Ecosystem-K--HS%20%2F%2F%20Human%20System-0ea5e9)](https://github.com/gerardofcesta/K-Human-System)
 [![Live Platform](https://img.shields.io/badge/Live%20Public%20Beta-kairos.khuman.app-f59e0b)](https://kairos.khuman.app)
 
 > **Repository Transition Notice**
@@ -11,8 +11,8 @@
 >
 > Over multiple years of continuous R&D, quantitative engineering, and adversarial security hardening, that early Alpha prototype has transformed into **Kairos Financial HS**, one of the two core production platforms of the **[K-HS // Human System](https://khuman.app)** ecosystem.
 >
-> - **Explore the Technical Architecture of the New Kairos:** [**`github.com/gerardofrancescocesta-bot/Kairos-HS`**](https://github.com/gerardofrancescocesta-bot/Kairos-HS)
-> - **Explore the Unified K-HS Ecosystem Architecture:** [**`github.com/gerardofrancescocesta-bot/K-Human-System`**](https://github.com/gerardofrancescocesta-bot/K-Human-System)
+> - **Explore the Technical Architecture of the New Kairos:** [**`github.com/gerardofcesta/Kairos-HS`**](https://github.com/gerardofcesta/Kairos-HS)
+> - **Explore the Unified K-HS Ecosystem Architecture:** [**`github.com/gerardofcesta/K-Human-System`**](https://github.com/gerardofcesta/K-Human-System)
 > - **Access the Live Web Platform (Open Test Phase):** [**`https://kairos.khuman.app`**](https://kairos.khuman.app) · Portal: [**`https://khuman.app`**](https://khuman.app)
 
 ---
@@ -28,7 +28,7 @@ The original v1 codebase in this repository consisted of a single-user Python/St
 3. **Simple Linear Projections -> Quantitative Capital Allocation Engines:**
    What started as basic income/expense projection evolved into **SML/APT multi-factor portfolio diagnostics**, **FIRE 2.0 sequence-of-returns modeling**, **TAN/TAEG mortgage & debt-service feasibility**, **Auto TCO 2.0** (Purchase vs. Balloon vs. Leasing vs. Long-Term Rental with opportunity cost of capital), and **Real Net Spendable liquidity** net of Italian F24/INPS tax reserves.
 
-Because **Kairos Financial HS** is now an active commercial-track platform within **K-HS // Human System** (currently open in public beta prior to commercial licensing), proprietary application source code is maintained in private repositories, while full system specifications, mathematical models, and security architectures are documented publicly in **[`Kairos-HS`](https://github.com/gerardofrancescocesta-bot/Kairos-HS)**.
+Because **Kairos Financial HS** is now an active commercial-track platform within **K-HS // Human System** (currently open in public beta prior to commercial licensing), proprietary application source code is maintained in private repositories, while full system specifications, mathematical models, and security architectures are documented publicly in **[`Kairos-HS`](https://github.com/gerardofcesta/Kairos-HS)**.
 
 ---
 
@@ -63,7 +63,7 @@ flowchart LR
 
 | Destination | Purpose | Link |
 | :--- | :--- | :--- |
-| **Kairos-HS (GitHub)** | Deep-dive technical specification, quantitative models, security architecture & diagrams | [`github.com/gerardofrancescocesta-bot/Kairos-HS`](https://github.com/gerardofrancescocesta-bot/Kairos-HS) |
-| **K-Human-System (GitHub)** | Infrastructure topology, Caddy/Docker hardening & Zero-Knowledge `K // Ops` telemetry | [`github.com/gerardofrancescocesta-bot/K-Human-System`](https://github.com/gerardofrancescocesta-bot/K-Human-System) |
+| **Kairos-HS (GitHub)** | Deep-dive technical specification, quantitative models, security architecture & diagrams | [`github.com/gerardofcesta/Kairos-HS`](https://github.com/gerardofcesta/Kairos-HS) |
+| **K-Human-System (GitHub)** | Infrastructure topology, Caddy/Docker hardening & Privacy-by-Design `K // Ops` telemetry | [`github.com/gerardofcesta/K-Human-System`](https://github.com/gerardofcesta/K-Human-System) |
 | **Kairos Live WebApp** | Try the live platform during the open testing phase | [`https://kairos.khuman.app`](https://kairos.khuman.app) |
 | **K-HS Unified Portal** | Overview of the **Kairos** + **Klastos** Human System | [`https://khuman.app`](https://khuman.app) |
